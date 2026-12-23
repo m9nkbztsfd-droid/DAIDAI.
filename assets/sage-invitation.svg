@@ -3,40 +3,40 @@
   <desc id="desc">明亮西式花园风订婚邀请函，日期为2027年1月2日中午11:30，地点为宁波东钱湖华茂希尔顿酒店会议中心二层贵宾厅。</desc>
   <defs>
     <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#fffefa"/>
-      <stop offset="0.56" stop-color="#fffdf9"/>
-      <stop offset="1" stop-color="#f6fbfa"/>
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.56" stop-color="#f8fcff"/>
+      <stop offset="1" stop-color="#eaf6ff"/>
     </linearGradient>
     <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#edf7f8"/>
-      <stop offset="1" stop-color="#f6f8f1"/>
+      <stop offset="0" stop-color="#e2f2ff"/>
+      <stop offset="1" stop-color="#edf7ff"/>
     </linearGradient>
     <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="24"/>
     </filter>
-    <g id="sprig" fill="none" stroke="#9db4a5" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <g id="sprig" fill="none" stroke="#80a9c9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
       <path d="M4 155 C32 125 42 86 54 8"/>
-      <path d="M22 126 C2 120 -5 107 0 96 C18 99 28 108 22 126Z" fill="#dce9df" stroke="#a9beaf"/>
-      <path d="M34 99 C53 92 61 78 57 65 C40 71 31 82 34 99Z" fill="#e5eee2" stroke="#a9beaf"/>
-      <path d="M43 67 C24 61 17 47 22 35 C38 41 47 52 43 67Z" fill="#e2ece8" stroke="#a9beaf"/>
-      <path d="M51 36 C67 29 73 17 68 6 C54 12 47 23 51 36Z" fill="#eaf0dc" stroke="#a9beaf"/>
+      <path d="M22 126 C2 120 -5 107 0 96 C18 99 28 108 22 126Z" fill="#d3eafb" stroke="#94b8d4"/>
+      <path d="M34 99 C53 92 61 78 57 65 C40 71 31 82 34 99Z" fill="#e0f1fc" stroke="#94b8d4"/>
+      <path d="M43 67 C24 61 17 47 22 35 C38 41 47 52 43 67Z" fill="#dceefb" stroke="#94b8d4"/>
+      <path d="M51 36 C67 29 73 17 68 6 C54 12 47 23 51 36Z" fill="#e5f4ff" stroke="#94b8d4"/>
       <path d="M11 143 C-2 139 -11 131 -14 122"/>
       <path d="M29 112 C46 110 55 102 59 91"/>
     </g>
-    <g id="blossom" stroke="#d4b78c" stroke-width="1.6" fill="#fffaf0">
+    <g id="blossom" stroke="#92b8d7" stroke-width="1.6" fill="#f9fdff">
       <ellipse cx="0" cy="-13" rx="5.4" ry="9"/>
       <ellipse cx="12.4" cy="-4" rx="5.4" ry="9" transform="rotate(72 12.4 -4)"/>
       <ellipse cx="7.7" cy="10.5" rx="5.4" ry="9" transform="rotate(144 7.7 10.5)"/>
       <ellipse cx="-7.7" cy="10.5" rx="5.4" ry="9" transform="rotate(216 -7.7 10.5)"/>
       <ellipse cx="-12.4" cy="-4" rx="5.4" ry="9" transform="rotate(288 -12.4 -4)"/>
-      <circle cx="0" cy="0" r="3.6" fill="#e9cb91" stroke="none"/>
+      <circle cx="0" cy="0" r="3.6" fill="#b4d9f2" stroke="none"/>
     </g>
   </defs>
   <rect width="1200" height="1800" fill="url(#paper)"/>
-  <circle cx="90" cy="240" r="190" fill="#eef7f7" opacity=".62" filter="url(#soft)"/>
-  <circle cx="1100" cy="1510" r="205" fill="#fff1e8" opacity=".5" filter="url(#soft)"/>
-  <rect x="54" y="54" width="1092" height="1692" rx="5" fill="none" stroke="#d8c9a9" stroke-width="2"/>
-  <rect x="70" y="70" width="1060" height="1660" rx="3" fill="none" stroke="#e7ddc9" stroke-width="1"/>
+  <circle cx="90" cy="240" r="190" fill="#def1ff" opacity=".62" filter="url(#soft)"/>
+  <circle cx="1100" cy="1510" r="205" fill="#e5f3ff" opacity=".5" filter="url(#soft)"/>
+  <rect x="54" y="54" width="1092" height="1692" rx="5" fill="none" stroke="#b1cee3" stroke-width="2"/>
+  <rect x="70" y="70" width="1060" height="1660" rx="3" fill="none" stroke="#d4e5f1" stroke-width="1"/>
   <g opacity=".82" transform="translate(100 108) rotate(-12)"><use href="#sprig"/></g>
   <g opacity=".76" transform="translate(1102 1690) rotate(168)"><use href="#sprig"/></g>
   <g opacity=".72" transform="translate(1086 115) rotate(20) scale(.82)"><use href="#sprig"/></g>
@@ -46,35 +46,35 @@
   <g transform="translate(1063 1508) scale(.85)"><use href="#blossom"/></g>
   <g transform="translate(133 1517) scale(.65)"><use href="#blossom"/></g>
 
-  <text x="600" y="235" text-anchor="middle" fill="#9a8868" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="6">A CELEBRATION OF LOVE</text>
-  <path d="M455 273 H570 M630 273 H745" stroke="#d8c49c" stroke-width="1.5"/>
-  <path d="M600 264 C594 256 582 264 600 280 C618 264 606 256 600 264Z" fill="#c8a875"/>
+  <text x="600" y="235" text-anchor="middle" fill="#557b99" font-family="Georgia, 'Times New Roman', serif" font-size="21" letter-spacing="6">A CELEBRATION OF LOVE</text>
+  <path d="M455 273 H570 M630 273 H745" stroke="#b3cee2" stroke-width="1.5"/>
+  <path d="M600 264 C594 256 582 264 600 280 C618 264 606 256 600 264Z" fill="#89b4d5"/>
 
-  <text x="600" y="425" text-anchor="middle" fill="#425e59" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="78" font-weight="500" letter-spacing="10">订 婚 之 邀</text>
-  <text x="600" y="482" text-anchor="middle" fill="#9c8b6e" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="5">ENGAGEMENT INVITATION</text>
+  <text x="600" y="425" text-anchor="middle" fill="#315975" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="78" font-weight="500" letter-spacing="10">订 婚 之 邀</text>
+  <text x="600" y="482" text-anchor="middle" fill="#557b99" font-family="Georgia, 'Times New Roman', serif" font-size="17" letter-spacing="5">ENGAGEMENT INVITATION</text>
 
-  <text x="600" y="592" text-anchor="middle" fill="#5f7068" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="30" letter-spacing="4">时序安然，良辰既定</text>
-  <text x="600" y="648" text-anchor="middle" fill="#5f7068" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="30" letter-spacing="4">以爱为盟，静候相逢</text>
-  <text x="600" y="720" text-anchor="middle" fill="#776f63" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="23" letter-spacing="1.5">诚邀您共赴我们的订婚之喜，</text>
-  <text x="600" y="762" text-anchor="middle" fill="#776f63" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="23" letter-spacing="1.5">同证这份温柔期许</text>
+  <text x="600" y="592" text-anchor="middle" fill="#42657d" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="30" letter-spacing="4">时序安然，良辰既定</text>
+  <text x="600" y="648" text-anchor="middle" fill="#42657d" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="30" letter-spacing="4">以爱为盟，静候相逢</text>
+  <text x="600" y="720" text-anchor="middle" fill="#496276" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="23" letter-spacing="1.5">诚邀您共赴我们的订婚之喜，</text>
+  <text x="600" y="762" text-anchor="middle" fill="#496276" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="23" letter-spacing="1.5">同证这份温柔期许</text>
 
-  <rect x="184" y="825" width="832" height="284" rx="8" fill="url(#blue)" stroke="#d9e5df" stroke-width="1.5"/>
-  <text x="600" y="879" text-anchor="middle" fill="#78928a" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="5">SAVE THE DATE</text>
-  <path d="M355 903 H845" stroke="#d1c09e" stroke-width="1.3"/>
-  <text x="600" y="974" text-anchor="middle" fill="#344f4b" font-family="Georgia, 'Times New Roman', serif" font-size="52" letter-spacing="3">2027 <tspan fill="#c1a778" font-size="36">·</tspan> 01 <tspan fill="#c1a778" font-size="36">·</tspan> 02</text>
-  <text x="600" y="1023" text-anchor="middle" fill="#556a63" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="23" letter-spacing="3">公历 1 月 2 日  星期六</text>
-  <text x="600" y="1070" text-anchor="middle" fill="#556a63" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="23" letter-spacing="3">中午 11:30</text>
+  <rect x="184" y="825" width="832" height="284" rx="8" fill="url(#blue)" stroke="#bed9ed" stroke-width="1.5"/>
+  <text x="600" y="879" text-anchor="middle" fill="#547e9c" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="5">SAVE THE DATE</text>
+  <path d="M355 903 H845" stroke="#a9c9df" stroke-width="1.3"/>
+  <text x="600" y="974" text-anchor="middle" fill="#294e69" font-family="Georgia, 'Times New Roman', serif" font-size="52" letter-spacing="3">2027 <tspan fill="#7ba8c8" font-size="36">·</tspan> 01 <tspan fill="#7ba8c8" font-size="36">·</tspan> 02</text>
+  <text x="600" y="1023" text-anchor="middle" fill="#40627b" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="23" letter-spacing="3">公历 1 月 2 日  星期六</text>
+  <text x="600" y="1070" text-anchor="middle" fill="#40627b" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="23" letter-spacing="3">中午 11:30</text>
 
-  <text x="600" y="1183" text-anchor="middle" fill="#9a8868" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="5">THE VENUE</text>
-  <text x="600" y="1243" text-anchor="middle" fill="#405a54" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="28" letter-spacing="1">宁波东钱湖华茂希尔顿酒店</text>
-  <text x="600" y="1290" text-anchor="middle" fill="#596861" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="22" letter-spacing="1">会议中心二层贵宾厅</text>
-  <path d="M430 1320 H770" stroke="#ded2bb" stroke-width="1.2"/>
-  <text x="600" y="1367" text-anchor="middle" fill="#7c7a70" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="1">浙江省宁波市鄞州区东钱湖镇</text>
-  <text x="600" y="1405" text-anchor="middle" fill="#7c7a70" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="1">连心路 99 号</text>
+  <text x="600" y="1183" text-anchor="middle" fill="#557b99" font-family="Georgia, 'Times New Roman', serif" font-size="18" letter-spacing="5">THE VENUE</text>
+  <text x="600" y="1243" text-anchor="middle" fill="#315975" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="28" letter-spacing="1">宁波东钱湖华茂希尔顿酒店</text>
+  <text x="600" y="1290" text-anchor="middle" fill="#42647c" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="22" letter-spacing="1">会议中心二层贵宾厅</text>
+  <path d="M430 1320 H770" stroke="#c8ddec" stroke-width="1.2"/>
+  <text x="600" y="1367" text-anchor="middle" fill="#4e687b" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="1">浙江省宁波市鄞州区东钱湖镇</text>
+  <text x="600" y="1405" text-anchor="middle" fill="#4e687b" font-family="'Noto Sans CJK SC','Microsoft YaHei',sans-serif" font-size="19" letter-spacing="1">连心路 99 号</text>
 
-  <path d="M452 1486 H560 M640 1486 H748" stroke="#d8c49c" stroke-width="1.4"/>
-  <path d="M600 1477 C594 1469 582 1477 600 1493 C618 1477 606 1469 600 1477Z" fill="#c8a875"/>
-  <text x="600" y="1558" text-anchor="middle" fill="#536760" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="27" letter-spacing="6">静候光临，不胜感念</text>
-  <text x="600" y="1622" text-anchor="middle" fill="#a3967d" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="4">WITH JOY AND GRATITUDE</text>
+  <path d="M452 1486 H560 M640 1486 H748" stroke="#b3cee2" stroke-width="1.4"/>
+  <path d="M600 1477 C594 1469 582 1477 600 1493 C618 1477 606 1469 600 1477Z" fill="#89b4d5"/>
+  <text x="600" y="1558" text-anchor="middle" fill="#385e79" font-family="'Noto Serif CJK SC','Songti SC','STSong',serif" font-size="27" letter-spacing="6">静候光临，不胜感念</text>
+  <text x="600" y="1622" text-anchor="middle" fill="#5f8098" font-family="Georgia, 'Times New Roman', serif" font-size="16" letter-spacing="4">WITH JOY AND GRATITUDE</text>
 </svg>
 
